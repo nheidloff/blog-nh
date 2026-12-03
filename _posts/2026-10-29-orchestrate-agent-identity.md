@@ -9,6 +9,7 @@ permalink: /article/orchestrate-agent-identity/
 custom_permalink:
     - article/orchestrate-agent-identity/
 image: /assets/img/2026/11/agent-identity-0.jpg
+pin: true
 ---
 
 *At TechXchange, IBM announced the general availability of IBM Agent Identity. This post explores an example of how to use Agent Identity in watsonx Orchestrate.*
