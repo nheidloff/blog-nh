@@ -1,7 +1,7 @@
 ---
 id: nh-201
 title: "From Agent Islands to Enterprise Control"
-date: 2026-12-02 00:01:00 +0100
+date: 2026-12-03 00:01:00 +0100
 author: 'Niklas Heidloff'
 layout: post
 guid: 'heidloff.net/nh-201'
