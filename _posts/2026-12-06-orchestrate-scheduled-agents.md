@@ -17,7 +17,7 @@ My colleagues recently published an article [Securing enterprise AI integrations
 
 > As enterprises adopt AI agents to automate business processes, those agents increasingly act on their own when running scheduled workflows, calling enterprise APIs, and querying sensitive business data with no human logged in. Every one of those calls has to be authenticated, authorized, and governed by enterprise security policy. That requires a verifiable machine identity, not an interactive user login.
 
-Enterprises therefore need a standardized approach to non-interactive authentication that integrates with their existing identity and access management infrastructure. The OAuth 2.0 JSON Web Token (JWT) Bearer Grant](https://www.rfc-editor.org/info/rfc7523/) (RFC 7523) provides such a mechanism.
+Enterprises therefore need a standardized approach to non-interactive authentication that integrates with their existing identity and access management infrastructure. The [OAuth 2.0 JSON Web Token (JWT) Bearer Grant](https://www.rfc-editor.org/info/rfc7523/) (RFC 7523) provides such a mechanism.
 
 ## Certificate
 
