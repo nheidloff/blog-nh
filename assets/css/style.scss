@@ -27,7 +27,7 @@ $tab-count: {{ site.tabs | size | minus: 1 }}; // home plus regular tabs, exclud
     left: 0;
     width: 100%;
     padding: 0 1rem;
-    text-align: left;
+    text-align: center;
     font-size: 0.65rem;
     line-height: 1.35;
     opacity: 0.6;
@@ -48,13 +48,6 @@ $tab-count: {{ site.tabs | size | minus: 1 }}; // home plus regular tabs, exclud
       }
 
     }
-  }
-}
-
-@media (min-width: 1650px) {
-  #sidebar .legal-links {
-    padding-left: 3.65rem;
-    padding-right: 1rem;
   }
 }
 
