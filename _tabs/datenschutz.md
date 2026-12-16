@@ -55,6 +55,4 @@ This website does not use Google Analytics or any other audience measurement ser
 
 Subject to the applicable legal requirements, you have the right to access, rectify, erase, or restrict the processing of your personal data, as well as the right to data portability and the right to object. To exercise these rights, you can use the contact details provided in the [Legal Disclosure](/legal-disclosure/).
 
-You also have the right to lodge a complaint with a data protection supervisory authority. In particular, you may contact the [State Commissioner for Data Protection and Freedom of Information of North Rhine-Westphalia](https://www.ldi.nrw.de/).
-
 Last updated: December 2026
