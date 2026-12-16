@@ -1,0 +1,117 @@
+---
+---
+
+/*
+  If the number of TAB files has changed, the following variable is required.
+  And it must be defined before `@import`.
+*/
+$tab-count: {{ site.tabs | size | minus: 1 }}; // home plus regular tabs, excluding two legal links
+
+@import "{{ site.theme }}";
+
+/* append your custom style below */
+
+#sidebar {
+  .sidebar-footer {
+    flex-shrink: 0;
+    padding-bottom: 1.8rem;
+  }
+
+  .sidebar-bottom {
+    margin-bottom: 0.35rem;
+  }
+
+  .legal-links {
+    position: absolute;
+    bottom: 0.65rem;
+    left: 0;
+    width: 100%;
+    padding: 0 1rem;
+    text-align: left;
+    font-size: 0.65rem;
+    line-height: 1.35;
+    opacity: 0.6;
+
+    a {
+      display: inline;
+      width: auto;
+      letter-spacing: 0;
+
+      &.active {
+        color: var(--sidebar-active-color);
+      }
+
+      + a::before {
+        content: "·";
+        margin: 0 0.3rem;
+        color: var(--sidebar-muted-color);
+      }
+
+    }
+  }
+}
+
+@media (min-width: 1650px) {
+  #sidebar .legal-links {
+    padding-left: 3.65rem;
+    padding-right: 1rem;
+  }
+}
+
+.third-party-embed {
+  width: 100%;
+  margin: 1.5rem 0;
+  border: 1px solid var(--main-border-color);
+  border-radius: 0.4rem;
+  overflow: hidden;
+  background: var(--main-bg);
+
+  .third-party-placeholder {
+    min-height: 12rem;
+    padding: 2rem 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0.65rem;
+    text-align: center;
+    color: var(--text-muted-color);
+
+    strong {
+      color: var(--text-color);
+      font-size: 1.05rem;
+    }
+
+    span,
+    a {
+      font-size: 0.85rem;
+    }
+
+    button {
+      padding: 0.45rem 0.9rem;
+      border: 1px solid var(--link-color);
+      border-radius: 0.25rem;
+      background: transparent;
+      color: var(--link-color);
+      cursor: pointer;
+
+      &:hover,
+      &:focus {
+        background: var(--link-color);
+        color: var(--main-bg);
+      }
+    }
+  }
+
+  iframe {
+    display: block;
+    width: 100% !important;
+    max-width: 100%;
+    margin: 0;
+    border: 0 !important;
+  }
+
+  iframe[hidden] {
+    display: none;
+  }
+}
