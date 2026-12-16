@@ -6,7 +6,9 @@ order: 4
 permalink: /legal-disclosure/
 ---
 
-## Information pursuant to Section 18 MStV
+## Impressum
+
+Information pursuant to Section 18(1) of the German Interstate Media Treaty (Medienstaatsvertrag, MStV).
 
 Niklas Heidloff  
 c/o IP-Management #13445  
@@ -15,6 +17,8 @@ Ludwig-Erhard-Str. 18
 Germany
 
 ## Editorial responsibility
+
+Responsible for editorial content pursuant to Section 18(2) MStV:
 
 Niklas Heidloff  
 Address as above
