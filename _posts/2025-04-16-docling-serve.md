@@ -43,6 +43,8 @@ Additionally, there is a better user interface under the path '/ui'. The screens
 
 [Deployments](https://github.com/docling-project/docling-serve/blob/main/docs/deployment.md) to watsonx.ai can be done via the following commands:
 
+{% raw %}
+
 ```bash
 oc login ...
 oc new-project doclink-serve
@@ -63,6 +65,8 @@ curl -X 'POST' \
     "http_sources": [{"url": "https://arxiv.org/pdf/2501.17887"}]
   }'
 ```
+{% endraw %}
+
 
 After the deployment the resources are displayed in the OpenShift console.
 

@@ -40,6 +40,8 @@ Local models can be utilized, for example with Ollama. The example below leverag
 
 Here is the complete code of the sample. The first part shows the agent definition and invocation, the last part shows how to enable tracing.
 
+{% raw %}
+
 ```typescript
 import "dotenv/config.js";
 import { BeeAgent } from "@/agents/bee/agent.js";
@@ -152,6 +154,8 @@ try {
   process.exit(0);
 }
 ```
+{% endraw %}
+
 
 ## Traceability
 

@@ -155,6 +155,8 @@ defaults:
 
 sass:
   style: compressed
+  # The Chirpy theme still uses @import; silence only that deprecation notice
+  silence_deprecations: ['import']
 
 compress_html:
   clippings: all

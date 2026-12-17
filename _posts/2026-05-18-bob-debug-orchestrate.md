@@ -65,11 +65,15 @@ describe it and suggest steps how to fix it.
 
 The skill reads the logs from the tool container which executes custom Python tools and from the tempus runtime which executes agentic workflows. Dependent on your scenarios you might also want to add the logs of further Orchestrate containers.
 
+{% raw %}
+
 ```bash
 orchestrate server ssh
 niklasheidloff@lima-ibm-watsonx-orchestrate:/Users/niklasheidloff/Desktop$ 
 docker ps --format "table {{.Names}}"
 ```
+{% endraw %}
+
 
 Note: The skill only works in the 'Advanced' mode right now.
 

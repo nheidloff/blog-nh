@@ -46,6 +46,8 @@ For security reasons the generated code is run in container sandboxes. This is i
 
 Here is the complete source code. Note the part where the agent is defined with the 'PythonTool'.
 
+{% raw %}
+
 ```
 import "dotenv/config.js";
 import { BeeAgent } from "@/agents/bee/agent.js";
@@ -173,6 +175,8 @@ try {
   process.exit(0);
 }
 ```
+{% endraw %}
+
 
 ## Flow
 
